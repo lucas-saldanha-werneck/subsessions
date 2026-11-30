@@ -1,6 +1,6 @@
 ---
 name: subsession
-description: Hand a long, tool-heavy task to a "subsession", a separate Claude Code session in Code Mode that this session starts in hidden tmux and talks to with SendMessage, while this session keeps Remote Control on. Use when the user says "/subsession", "use a subsession", "run this in Code Mode", "do it in a subsession", or asks for Code Mode while they are on the phone (Code Mode turns Remote Control off, so it cannot run in this session). Not for short tasks: a normal subagent is lighter.
+description: 'Hand a long, tool-heavy task to a "subsession", a separate Claude Code session in Code Mode that this session starts in hidden tmux and talks to with SendMessage, while this session keeps Remote Control on. Use when the user says "/subsession", "use a subsession", "run this in Code Mode", "do it in a subsession", or asks for Code Mode while they are on the phone (Code Mode turns Remote Control off, so it cannot run in this session). Not for short tasks: a normal subagent is lighter.'
 ---
 
 # subsession: Code Mode work, driven from this session

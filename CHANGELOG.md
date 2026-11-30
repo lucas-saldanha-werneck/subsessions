@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 (2026-11-30)
+
+- The skill description is now quoted in the SKILL.md header. Unquoted, its ": " broke strict YAML parsers, so tools such as `npx skills` found no skill in the repo.
+
 ## 0.3.0 (2026-11-19)
 
 - Each subsession gets a tab in the tmux session of the session that started it, named `⚙ <name>`. Selecting or clicking the tab shows the subsession's conversation; clicking the main window goes back. The tab opens in the background (the current window keeps the focus) and closes when the subsession stops, is killed or crashes. Nothing changes when the starting session is not in tmux. `CLAUDE_SUB_TAB=0` turns it off; `CLAUDE_SUB_TAB_PREFIX` changes the `⚙ `. `start` prints `"tab": true` when it opened one. Subsessions started before 0.3.0 have no tab: stop and start them again.

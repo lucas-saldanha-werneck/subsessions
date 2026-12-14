@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/lucas-saldanha-werneck/subsessions/actions/workflows/test.yml/badge.svg)](https://github.com/lucas-saldanha-werneck/subsessions/actions/workflows/test.yml)
 [![License](https://img.shields.io/github/license/lucas-saldanha-werneck/subsessions)](LICENSE)
+[![plugin score](https://img.shields.io/badge/plugin%20score-98.8%20A-brightgreen)](https://github.com/NVIDIA/SkillEvaluator)
 
 Run long tasks in Claude Code's [Code Mode](https://code.claude.com/docs/en/code-mode) from a session that keeps [Remote Control](https://code.claude.com/docs/en/remote-control) on.
 
